@@ -3,8 +3,8 @@
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
     "updated": "2026-12-05",
-    "generated_at": "2026-12-05T07:02:08+08:00",
-    "generated_label": "2026-12-05 07:02",
+    "generated_at": "2026-12-05T12:24:37+08:00",
+    "generated_label": "2026-12-05 12:24",
     "offline": false,
     "stats": {
       "total": 28,
@@ -720,19 +720,19 @@
     },
     {
       "date": "2026-12-05",
-      "title": "免费模型 · Recursive: Flint Latest (free)",
-      "summary": "This model always redirects to the latest model in the Flint family.",
+      "title": "免费模型 · Tinsel Alpha",
+      "summary": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling ke…",
       "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
       "tag": "模型",
       "live": true
     },
     {
       "date": "2026-12-05",
-      "title": "免费模型 · ScaleDown: Toolcall (free)",
-      "summary": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it ne…",
+      "title": "免费模型 · Recursive: Flint Latest (free)",
+      "summary": "This model always redirects to the latest model in the Flint family.",
       "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/scaledown/toolcall:free",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "tag": "模型",
       "live": true
     },
