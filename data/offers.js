@@ -3,9 +3,9 @@ window.__FREE_TOKEN_DATA__ = {
   "meta": {
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
-    "updated": "2026-12-16",
-    "generated_at": "2026-12-16T15:45:39+08:00",
-    "generated_label": "2026-12-16 15:45",
+    "updated": "2026-12-17",
+    "generated_at": "2026-12-17T02:34:14+08:00",
+    "generated_label": "2026-12-17 02:34",
     "offline": false,
     "stats": {
       "total": 28,
@@ -684,7 +684,7 @@ window.__FREE_TOKEN_DATA__ = {
   ],
   "news": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "ChatGPT · 限时活动",
       "summary": "Codex 免费 Reset",
       "source": "FreeToken 官方台账",
@@ -693,7 +693,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "豆包工作 · 限时活动",
       "summary": "低倍率模型 / 小额免费",
       "source": "FreeToken 官方台账",
@@ -702,7 +702,34 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
+      "title": "TRAE · 免费层",
+      "summary": "中国版免费用户积分",
+      "source": "FreeToken 官方台账",
+      "url": "https://raw.githubusercontent.com/AIPMAndy/FreeToken/main/README.md",
+      "tag": "政策",
+      "live": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "摩尔线程 · 限时活动",
+      "summary": "Coding Plan 限免",
+      "source": "FreeToken 官方台账",
+      "url": "https://raw.githubusercontent.com/AIPMAndy/FreeToken/main/README.md",
+      "tag": "政策",
+      "live": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Freebuff · 免费层",
+      "summary": "广告支持的编程额度",
+      "source": "FreeToken 官方台账",
+      "url": "https://raw.githubusercontent.com/AIPMAndy/FreeToken/main/README.md",
+      "tag": "政策",
+      "live": true
+    },
+    {
+      "date": "2026-12-17",
       "title": "Kimi K3.1 Pro 限流致歉：全体订阅会员补偿 25% 额度",
       "summary": "所有档位订阅会员，按月度额度总额的 25% 做一次一次性重置补偿（约等于白送一周用量）；用量不足 25% 的直接清零重算。无需申领，用量条自动刷新。",
       "source": "什么值得买 · AI 权益清单",
@@ -711,7 +738,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "智谱 ZCode 每日 3 亿 GLM-5.3-Flash 免费额度上线",
       "summary": "App 内每日发放 3 亿 GLM-5.3-Flash Token，需升级到最新版，领取后切到 Global Building 并选 GLM-5.3-Flash 模型。",
       "source": "什么值得买 · AI 权益清单",
@@ -720,7 +747,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "免费模型 · Google: Lyria 4",
       "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
       "source": "OpenRouter 免费模型",
@@ -729,7 +756,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "免费模型 · ScaleDown: Toolcall Fast (free)",
       "summary": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds …",
       "source": "OpenRouter 免费模型",
@@ -738,21 +765,12 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-16",
-      "title": "免费模型 · Meta: Muse Ember 1.1 (free)",
-      "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for hi…",
+      "date": "2026-12-17",
+      "title": "免费模型 · Recursive: Flint Latest (free)",
+      "summary": "This model always redirects to the latest model in the Flint family.",
       "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "tag": "模型",
-      "live": true
-    },
-    {
-      "date": "2026-12-14",
-      "title": "OpenRouter 免费模型 · 官方免费层",
-      "summary": ":free 模型 20 RPM、50 请求/日；累计购买至少 $10 额度后日上限可提高至 1,000 次。",
-      "source": "FreeToken 官方台账",
-      "url": "https://openrouter.ai/models?max_price=0",
-      "tag": "政策",
       "live": true
     },
     {
@@ -761,15 +779,6 @@ window.__FREE_TOKEN_DATA__ = {
       "summary": "实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。",
       "source": "FreeToken 官方台账",
       "url": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
-      "tag": "政策",
-      "live": true
-    },
-    {
-      "date": "2026-11-18",
-      "title": "微信小程序成长计划 / CloudBase · 试用 / 限时权益",
-      "summary": "符合报名条件的小程序可申领 10 亿 Token + 10 万张生图资源包，领取后 6 个月有效；二期报名截至 2026-12-31。",
-      "source": "FreeToken 官方台账",
-      "url": "https://mp.weixin.qq.com/",
       "tag": "政策",
       "live": true
     },
@@ -812,15 +821,6 @@ window.__FREE_TOKEN_DATA__ = {
       "source": "七牛云官方活动页",
       "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "tag": "活动"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "Google Gemini API · 官方免费层",
-      "summary": "Gemini 2.5 Flash / Flash-Lite 等部分模型有免费输入输出 Token；实时 RPM/TPM/RPD 按项目和模型显示。",
-      "source": "FreeToken 官方台账",
-      "url": "https://aistudio.google.com/",
-      "tag": "政策",
-      "live": true
     },
     {
       "date": "2026-10-22",
