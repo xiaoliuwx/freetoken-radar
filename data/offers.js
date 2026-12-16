@@ -4,8 +4,8 @@ window.__FREE_TOKEN_DATA__ = {
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
     "updated": "2026-12-16",
-    "generated_at": "2026-12-16T00:21:11+08:00",
-    "generated_label": "2026-12-16 00:21",
+    "generated_at": "2026-12-16T15:45:39+08:00",
+    "generated_label": "2026-12-16 15:45",
     "offline": false,
     "stats": {
       "total": 28,
@@ -721,19 +721,28 @@ window.__FREE_TOKEN_DATA__ = {
     },
     {
       "date": "2026-12-16",
-      "title": "免费模型 · Meta: Muse Ember 1.1 (free)",
-      "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for hi…",
+      "title": "免费模型 · Google: Lyria 4",
+      "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
       "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+      "url": "https://openrouter.ai/google/lyria-4",
       "tag": "模型",
       "live": true
     },
     {
       "date": "2026-12-16",
-      "title": "免费模型 · Recursive: Flint Latest (free)",
-      "summary": "This model always redirects to the latest model in the Flint family.",
+      "title": "免费模型 · ScaleDown: Toolcall Fast (free)",
+      "summary": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds …",
       "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+      "tag": "模型",
+      "live": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": "免费模型 · Meta: Muse Ember 1.1 (free)",
+      "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for hi…",
+      "source": "OpenRouter 免费模型",
+      "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
       "tag": "模型",
       "live": true
     },
