@@ -4,8 +4,8 @@ window.__FREE_TOKEN_DATA__ = {
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
     "updated": "2026-12-19",
-    "generated_at": "2026-12-19T09:49:04+08:00",
-    "generated_label": "2026-12-19 09:49",
+    "generated_at": "2026-12-19T15:16:22+08:00",
+    "generated_label": "2026-12-19 15:16",
     "offline": false,
     "stats": {
       "total": 28,
@@ -748,6 +748,15 @@ window.__FREE_TOKEN_DATA__ = {
     },
     {
       "date": "2026-12-19",
+      "title": "免费模型 · Prime Intellect: INTELLECT-4 (free)",
+      "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Ba…",
+      "source": "OpenRouter 免费模型",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "tag": "模型",
+      "live": true
+    },
+    {
+      "date": "2026-12-19",
       "title": "免费模型 · Google: Lyria 4",
       "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
       "source": "OpenRouter 免费模型",
@@ -761,15 +770,6 @@ window.__FREE_TOKEN_DATA__ = {
       "summary": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds …",
       "source": "OpenRouter 免费模型",
       "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
-      "tag": "模型",
-      "live": true
-    },
-    {
-      "date": "2026-12-19",
-      "title": "免费模型 · Recursive: Flint Latest (free)",
-      "summary": "This model always redirects to the latest model in the Flint family.",
-      "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "tag": "模型",
       "live": true
     },
