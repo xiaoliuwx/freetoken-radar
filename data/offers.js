@@ -3,9 +3,9 @@ window.__FREE_TOKEN_DATA__ = {
   "meta": {
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
-    "updated": "2026-12-24",
-    "generated_at": "2026-12-24T19:05:47+08:00",
-    "generated_label": "2026-12-24 19:05",
+    "updated": "2026-12-25",
+    "generated_at": "2026-12-25T01:47:01+08:00",
+    "generated_label": "2026-12-25 01:47",
     "offline": false,
     "stats": {
       "total": 28,
@@ -684,7 +684,7 @@ window.__FREE_TOKEN_DATA__ = {
   ],
   "news": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "ChatGPT · 限时活动",
       "summary": "Codex 免费 Reset",
       "source": "FreeToken 官方台账",
@@ -693,7 +693,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "豆包工作 · 限时活动",
       "summary": "低倍率模型 / 小额免费",
       "source": "FreeToken 官方台账",
@@ -702,7 +702,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "TRAE · 免费层",
       "summary": "中国版免费用户积分",
       "source": "FreeToken 官方台账",
@@ -711,7 +711,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "摩尔线程 · 限时活动",
       "summary": "Coding Plan 限免",
       "source": "FreeToken 官方台账",
@@ -720,7 +720,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Freebuff · 免费层",
       "summary": "广告支持的编程额度",
       "source": "FreeToken 官方台账",
@@ -729,7 +729,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Kimi K3.1 Pro 限流致歉：全体订阅会员补偿 25% 额度",
       "summary": "所有档位订阅会员，按月度额度总额的 25% 做一次一次性重置补偿（约等于白送一周用量）；用量不足 25% 的直接清零重算。无需申领，用量条自动刷新。",
       "source": "什么值得买 · AI 权益清单",
@@ -738,7 +738,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "智谱 ZCode 每日 3 亿 GLM-5.3-Flash 免费额度上线",
       "summary": "App 内每日发放 3 亿 GLM-5.3-Flash Token，需升级到最新版，领取后切到 Global Building 并选 GLM-5.3-Flash 模型。",
       "source": "什么值得买 · AI 权益清单",
@@ -747,7 +747,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "免费模型 · Prime Intellect: INTELLECT-4 (free)",
       "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Ba…",
       "source": "OpenRouter 免费模型",
@@ -756,7 +756,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "免费模型 · Google: Lyria 4",
       "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
       "source": "OpenRouter 免费模型",
@@ -765,7 +765,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "免费模型 · Recursive: Flint Latest (free)",
       "summary": "This model always redirects to the latest model in the Flint family.",
       "source": "OpenRouter 免费模型",
