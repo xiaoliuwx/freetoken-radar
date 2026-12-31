@@ -3,8 +3,8 @@
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
     "updated": "2026-12-31",
-    "generated_at": "2026-12-31T11:17:31+08:00",
-    "generated_label": "2026-12-31 11:17",
+    "generated_at": "2026-12-31T19:14:23+08:00",
+    "generated_label": "2026-12-31 19:14",
     "offline": false,
     "stats": {
       "total": 28,
@@ -729,6 +729,15 @@
     },
     {
       "date": "2026-12-31",
+      "title": "七牛云 Conatus 限时免费 API · 试用 / 限时权益",
+      "summary": "基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2027-01-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。",
+      "source": "FreeToken 官方台账",
+      "url": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
+      "tag": "政策",
+      "live": true
+    },
+    {
+      "date": "2026-12-31",
       "title": "免费模型 · Prime Intellect: INTELLECT-4 (free)",
       "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Ba…",
       "source": "OpenRouter 免费模型",
@@ -752,15 +761,6 @@
       "source": "OpenRouter 免费模型",
       "url": "https://openrouter.ai/~recursive/flint-latest:free",
       "tag": "模型",
-      "live": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "七牛云 Conatus 限时免费 API · 试用 / 限时权益",
-      "summary": "基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2026-12-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。",
-      "source": "FreeToken 官方台账",
-      "url": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
-      "tag": "政策",
       "live": true
     },
     {
