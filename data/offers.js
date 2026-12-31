@@ -3,9 +3,9 @@ window.__FREE_TOKEN_DATA__ = {
   "meta": {
     "title": "FreeToken Radar · 免费 AI Token 实时雷达",
     "note": "所有额度信息来自平台官方页面与公开资讯，政策随时可能调整，领取前请以官方控制台显示为准。",
-    "updated": "2026-12-31",
-    "generated_at": "2026-12-31T19:14:23+08:00",
-    "generated_label": "2026-12-31 19:14",
+    "updated": "2027-01-01",
+    "generated_at": "2027-01-01T02:49:35+08:00",
+    "generated_label": "2027-01-01 02:49",
     "offline": false,
     "stats": {
       "total": 28,
@@ -684,7 +684,7 @@ window.__FREE_TOKEN_DATA__ = {
   ],
   "news": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "ChatGPT · 限时活动",
       "summary": "Codex 免费 Reset",
       "source": "FreeToken 官方台账",
@@ -693,7 +693,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "豆包工作 · 限时活动",
       "summary": "低倍率模型 / 小额免费",
       "source": "FreeToken 官方台账",
@@ -702,7 +702,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "TRAE · 免费层",
       "summary": "中国版免费用户积分",
       "source": "FreeToken 官方台账",
@@ -711,7 +711,7 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "摩尔线程 · 限时活动",
       "summary": "Coding Plan 限免",
       "source": "FreeToken 官方台账",
@@ -720,12 +720,39 @@ window.__FREE_TOKEN_DATA__ = {
       "live": true
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "Freebuff · 免费层",
       "summary": "广告支持的编程额度",
       "source": "FreeToken 官方台账",
       "url": "https://raw.githubusercontent.com/AIPMAndy/FreeToken/main/README.md",
       "tag": "政策",
+      "live": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "免费模型 · Prime Intellect: INTELLECT-4 (free)",
+      "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Ba…",
+      "source": "OpenRouter 免费模型",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "tag": "模型",
+      "live": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "免费模型 · Google: Lyria 4",
+      "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
+      "source": "OpenRouter 免费模型",
+      "url": "https://openrouter.ai/google/lyria-4",
+      "tag": "模型",
+      "live": true
+    },
+    {
+      "date": "2027-01-01",
+      "title": "免费模型 · Recursive: Flint Latest (free)",
+      "summary": "This model always redirects to the latest model in the Flint family.",
+      "source": "OpenRouter 免费模型",
+      "url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "tag": "模型",
       "live": true
     },
     {
@@ -735,33 +762,6 @@ window.__FREE_TOKEN_DATA__ = {
       "source": "FreeToken 官方台账",
       "url": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
       "tag": "政策",
-      "live": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "免费模型 · Prime Intellect: INTELLECT-4 (free)",
-      "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Ba…",
-      "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
-      "tag": "模型",
-      "live": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "免费模型 · Google: Lyria 4",
-      "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Gene…",
-      "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/google/lyria-4",
-      "tag": "模型",
-      "live": true
-    },
-    {
-      "date": "2026-12-31",
-      "title": "免费模型 · Recursive: Flint Latest (free)",
-      "summary": "This model always redirects to the latest model in the Flint family.",
-      "source": "OpenRouter 免费模型",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
-      "tag": "模型",
       "live": true
     },
     {
